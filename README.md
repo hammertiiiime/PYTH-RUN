@@ -4,9 +4,7 @@ A playable, Pyth Network–inspired arcade runner built entirely in a single HTM
 
 Pick a runner name, dash across a live-style market terminal, dodge volatility spikes and rogue sharks, and stack up `$PYTH` and `DATA` while the backdrop cycles through GOLD, BTC/USD, and PYTH/USD price charts.
 
-![gameplay screenshot placeholder](./screenshot.png)
-
-> Replace `screenshot.png` above with an actual capture of the game once you have one — it isn't included in this repo yet.
+<a href="https://ibb.co/wZyV12Ln"><img src="https://i.ibb.co/8nMqVQBy/2026-08-27-154057.png" alt="2026-08-27-154057" border="0"></a>
 
 ---
 
